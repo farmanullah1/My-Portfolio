@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaSun, FaMoon, FaBars, FaTimes } from 'react-icons/fa';
+import logoEmblem from '../../assets/images/logo-emblem.png';
 
 const NAV_ITEMS = [
   { label: 'About',          href: '#about'          },
@@ -36,8 +37,18 @@ const Navbar = ({ theme, toggleTheme, activeSection }) => {
       animate={{ y: 0,   opacity: 1 }}
       transition={{ duration: 0.55, ease: 'easeOut' }}
     >
-      <a href="#home" className="logo" onClick={close}>
-        Farmanullah<span className="logo-dot">.</span>
+      <a href="#home" className="logo" onClick={close} aria-label="Farmanullah Ansari — Home">
+        <img
+          src={logoEmblem}
+          alt="FA logo"
+          className="logo-emblem"
+          width={60}
+          height={38}
+          referrerPolicy="no-referrer"
+        />
+        <span className="logo-wordmark">
+          Farmanullah<span className="logo-dot">.</span>
+        </span>
       </a>
 
       {/* Desktop */}

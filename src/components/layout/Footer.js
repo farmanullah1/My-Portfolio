@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaTwitter, FaHeart } from 'react-icons/fa';
+import logoEmblem from '../../assets/images/logo-emblem.png';
 
 const LINKS   = [
   { label:'About',          href:'#about'          },
@@ -20,7 +21,17 @@ const Footer = () => (
     <div className="footer-inner">
       <div className="footer-top">
         <div className="footer-brand">
-          <a href="#home" className="footer-logo">Farmanullah.</a>
+          <a href="#home" className="footer-logo" aria-label="Farmanullah Ansari — Back to top">
+            <img
+              src={logoEmblem}
+              alt="FA logo"
+              className="footer-logo-emblem"
+              width={68}
+              height={44}
+              referrerPolicy="no-referrer"
+            />
+            <span className="footer-logo-wordmark">Farmanullah.</span>
+          </a>
           <p className="footer-tagline">Building the web, one line at a time.</p>
           <div className="footer-social-icons">
             {SOCIALS.map((s,i) => (

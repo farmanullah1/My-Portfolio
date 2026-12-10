@@ -286,8 +286,27 @@ section:hover h2::after { width:96px; }
 }
 
 .logo {
+  display:inline-flex; align-items:center; gap:10px; flex-shrink:0;
+  white-space:nowrap; text-decoration:none;
+}
+.logo-emblem {
+  height:38px; width:auto; display:block; object-fit:contain; flex-shrink:0;
+  filter: drop-shadow(0 0 10px rgba(42,157,143,.32)) drop-shadow(0 2px 6px rgba(0,0,0,.45));
+  transition: transform .2s cubic-bezier(0.16, 1, 0.3, 1), filter .2s ease;
+}
+body.light .logo-emblem {
+  filter: drop-shadow(0 2px 5px rgba(22,21,19,.16)) contrast(1.04);
+}
+.logo:hover .logo-emblem {
+  transform: translateY(-1px) scale(1.03);
+  filter: drop-shadow(0 0 14px rgba(255,90,54,.38)) drop-shadow(0 3px 8px rgba(0,0,0,.5));
+}
+body.light .logo:hover .logo-emblem {
+  filter: drop-shadow(0 3px 8px rgba(29,78,216,.24)) contrast(1.06);
+}
+.logo-wordmark {
   font-family:'Outfit',sans-serif;
-  font-size:1.8rem; font-weight:900; letter-spacing:-1px; flex-shrink:0;
+  font-size:1.65rem; font-weight:900; letter-spacing:-0.8px; line-height:1;
   background: linear-gradient(90deg, var(--c1), var(--c3), var(--c1));
   background-size:200% 100%;
   -webkit-background-clip:text; background-clip:text; color:transparent;
@@ -1546,8 +1565,23 @@ textarea { resize:vertical; }
 .footer-top { display:grid; grid-template-columns:1.6fr 1fr 1fr; gap:clamp(32px,5vw,64px); margin-bottom:42px; padding-bottom:42px; border-bottom:1px solid var(--border); }
 
 .footer-logo {
+  display:inline-flex; align-items:center; gap:12px; margin-bottom:12px;
+  white-space:nowrap; text-decoration:none;
+}
+.footer-logo-emblem {
+  height:44px; width:auto; display:block; object-fit:contain; flex-shrink:0;
+  filter: drop-shadow(0 0 12px rgba(42,157,143,.28)) drop-shadow(0 2px 6px rgba(0,0,0,.45));
+  transition: transform .2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+body.light .footer-logo-emblem {
+  filter: drop-shadow(0 2px 6px rgba(22,21,19,.16)) contrast(1.04);
+}
+.footer-logo:hover .footer-logo-emblem {
+  transform: translateY(-1px) scale(1.03);
+}
+.footer-logo-wordmark {
   font-family:'Outfit',sans-serif;
-  font-size:1.8rem; font-weight:900; display:inline-block; margin-bottom:10px; letter-spacing:-0.5px;
+  font-size:1.75rem; font-weight:900; letter-spacing:-0.5px; line-height:1;
   background:var(--grad-tri); -webkit-background-clip:text; background-clip:text; color:transparent;
 }
 .footer-tagline { color:var(--text-dim); font-size:.9rem; margin-bottom:22px; line-height:1.65; }
@@ -1774,7 +1808,9 @@ body.light .timeline-content::before { border-right-color: rgba(124,58,237,.12);
 
   section h2           { font-size:1.6rem; margin-bottom:28px; }
   .navbar              { height:60px; }
-  .logo                { font-size:1.5rem; }
+  .logo                { gap:8px; }
+  .logo-emblem         { height:32px; }
+  .logo-wordmark       { font-size:1.38rem; }
 
   .btn-primary, .btn-secondary { padding:11px 22px; font-size:.92rem; }
   .back-to-top         { width:40px; height:40px; font-size:.95rem; right:12px; bottom:16px; }
