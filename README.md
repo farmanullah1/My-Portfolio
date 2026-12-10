@@ -1,8 +1,31 @@
 # <img src="./src/assets/images/logo-emblem.png" alt="FA logo" width="32" height="32" style="vertical-align:middle;"/> Farmanullah Ansari — Software Engineer Portfolio
 
-A results-driven Software Engineer with a passion for building high-performance, scalable web applications. Expert in the **MERN stack** and **.NET ecosystem**, with a strong focus on clean architecture, containerization (Docker), and cloud infrastructure (AWS).
+<p align="center">
+  <b>A results-driven Software Engineer with a passion for building high-performance, scalable web applications.</b><br/>
+  Expert in the <b>MERN stack</b> and <b>.NET ecosystem</b>, with a strong focus on clean architecture, containerization (Docker), and cloud infrastructure (AWS).
+</p>
 
-🚀 **Live Portfolio:** https://farmanullah1.github.io/My-Portfolio/
+<p align="center">
+  <a href="https://github.com/farmanullah1/My-Portfolio"><img src="https://img.shields.io/badge/GitHub%20Repo-farmanullah1%2FMy--Portfolio-181717?logo=github&logoColor=white" alt="GitHub Repo"/></a>
+  <a href="https://farmanullah1.github.io/My-Portfolio/"><img src="https://img.shields.io/badge/Live%20Portfolio-GitHub%20Pages-2ea44f?logo=githubpages&logoColor=white" alt="Live Portfolio"/></a>
+  <a href="https://github.com/farmanullah1/My-Portfolio/stargazers"><img src="https://img.shields.io/github/stars/farmanullah1/My-Portfolio?style=social" alt="Stars"/></a>
+  <a href="https://github.com/farmanullah1/My-Portfolio/network/members"><img src="https://img.shields.io/github/forks/farmanullah1/My-Portfolio?style=social" alt="Forks"/></a>
+  <a href="https://github.com/farmanullah1/My-Portfolio/issues"><img src="https://img.shields.io/github/issues/farmanullah1/My-Portfolio" alt="Issues"/></a>
+  <a href="https://github.com/farmanullah1/My-Portfolio/commits/main"><img src="https://img.shields.io/github/last-commit/farmanullah1/My-Portfolio/main" alt="Last Commit"/></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/farmanullah1/My-Portfolio" alt="License"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/farmanullah1/My-Portfolio">🔗 View on GitHub</a> &nbsp;·&nbsp;
+  <a href="https://farmanullah1.github.io/My-Portfolio/">🚀 Live Demo</a> &nbsp;·&nbsp;
+  <a href="#🛠️-installation--local-development">💻 Local Setup</a>
+</p>
+
+---
+
+## 🏷️ Repository Topics
+
+`react` `vite` `framer-motion` `portfolio` `mern` `dotnet` `aspnet-core` `aws` `docker` `typescript` `javascript` `c-sharp` `kotlin` `android` `flutter` `three.js` `github-pages` `glassmorphism` `full-stack` `software-engineer` `css` `html`
 
 ---
 
@@ -11,7 +34,8 @@ A results-driven Software Engineer with a passion for building high-performance,
 </p>
 
 <p align="center">
-  <b>Full-Stack Software Engineer</b> · MERN · ASP.NET Core · AWS · Docker · Karachi, Pakistan 🇵🇰
+  <b>Farmanullah Ansari</b> · Full-Stack Software Engineer<br/>
+  MERN · ASP.NET Core · AWS · Docker · Karachi, Pakistan 🇵🇱 · Open to remote worldwide
 </p>
 
 <p align="center">
@@ -19,7 +43,6 @@ A results-driven Software Engineer with a passion for building high-performance,
   <a href="https://www.linkedin.com/in/farmanullah-ansari"><img src="https://img.shields.io/badge/LinkedIn-farmanullah--ansari-0077B5?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://x.com/farmanullah9088"><img src="https://img.shields.io/badge/X-@farmanullah9088-000000?logo=x&logoColor=white" alt="X"/></a>
   <a href="mailto:farmanullahansari999@gmail.com"><img src="https://img.shields.io/badge/Email-farmanullahansari999@gmail.com-EA4335?logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://farmanullah1.github.io/My-Portfolio/"><img src="https://img.shields.io/badge/Live%20Portfolio-GitHub%20Pages-2ea44f?logo=githubpages&logoColor=white" alt="Live Portfolio"/></a>
 </p>
 
 ---
@@ -48,6 +71,15 @@ A results-driven Software Engineer with a passion for building high-performance,
 This is a modern, single-page personal portfolio website built with **React 19** and **Vite**, styled with vanilla CSS and animated with **Framer Motion**. It showcases projects, skills, experience, certifications, blog articles, and contact information for Farmanullah Ansari, a Full-Stack Software Engineer based in Karachi, Pakistan.
 
 The site features a premium glassmorphism aesthetic, an advanced project filtering system, dark/light theme toggle, smooth scroll interactions, and a responsive design that works across mobile, tablet, and desktop.
+
+### 🔗 Repository & Live Links
+
+| Resource | URL |
+| :--- | :--- |
+| **GitHub Repository** | https://github.com/farmanullah1/My-Portfolio |
+| **Live Portfolio (GitHub Pages)** | https://farmanullah1.github.io/My-Portfolio/ |
+| **Issue Tracker** | https://github.com/farmanullah1/My-Portfolio/issues |
+| **Releases** | https://github.com/farmanullah1/My-Portfolio/releases |
 
 <p align="center">
   <img src="./public/assets/aistudio/Gemini_Generated_Image_7q1von7q1von7q1v_06210bc0.png" alt="Portfolio preview" width="700" style="border-radius:12px; border:1px solid #eee;"/>
