@@ -1,18 +1,18 @@
 import React, { useState, useEffect } from 'react';
-import './App.css';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import About from './components/About';
-import Skills from './components/Skills';
-import Certifications from './components/Certifications';
-import Projects from './components/Projects';
-import WhyMe from './components/WhyMe';
-import Blog from './components/Blog';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
-import Experience from './components/Experience';
-import ScrollProgress from './components/Scrollprogress';
-import BackToTop from './components/Backtotop';
+import './styles/App.css';
+import Navbar from './components/layout/Navbar';
+import ScrollProgress from './components/layout/ScrollProgress';
+import BackToTop from './components/layout/BackToTop';
+import Footer from './components/layout/Footer';
+import Hero from './components/sections/Hero';
+import About from './components/sections/About';
+import Skills from './components/sections/Skills';
+import Projects from './components/sections/Projects';
+import Experience from './components/sections/Experience';
+import Certifications from './components/sections/Certifications';
+import WhyMe from './components/sections/WhyMe';
+import Blog from './components/sections/Blog';
+import Contact from './components/sections/Contact';
 
 function App() {
   const [theme, setTheme] = useState('dark');

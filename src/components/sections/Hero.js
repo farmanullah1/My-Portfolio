@@ -8,8 +8,8 @@ import {
   SiReact, SiNodedotjs, SiTypescript, SiDotnet, 
   SiDocker, SiLinux, SiGithub, SiPython 
 } from 'react-icons/si';
-import profilePic from '../assets/profile2.webp';
-import cvFile from '../assets/Farmanullah Ansari CV - All.pdf';
+import profilePic from '../../assets/images/profile2.webp';
+import cvFile from '../../assets/documents/Farmanullah Ansari CV - All.pdf';
 
 const ROLES = [
   'Full-Stack Developer',
