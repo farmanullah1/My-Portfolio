@@ -23,6 +23,7 @@ const jsxInJsPlugin = {
 };
 
 export default defineConfig({
+  base: '/My-Portfolio/',
   plugins: [jsxInJsPlugin, react()],
   optimizeDeps: {
     rolldownOptions: {
