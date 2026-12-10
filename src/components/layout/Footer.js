@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaGithub, FaLinkedin, FaTwitter, FaHeart } from 'react-icons/fa';
-import logoEmblem from '../../assets/images/logo-emblem.png';
+import logoEmblem from '../../assets/images/logo.png';
 
 const LINKS   = [
   { label:'About',          href:'#about'          },
@@ -25,7 +25,7 @@ const Footer = () => (
             <img
               src={logoEmblem}
               alt="FA logo"
-              className="footer-logo-emblem"
+              className="footer-logo-img"
               width={68}
               height={44}
               referrerPolicy="no-referrer"

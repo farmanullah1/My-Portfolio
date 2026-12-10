@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { FaCode, FaLaptopCode, FaCloudUploadAlt, FaUserCheck, FaFileAlt, FaDownload } from 'react-icons/fa';
-import cvFile from '../../assets/documents/Farmanullah Ansari CV - All.pdf';
+import cvFile from '../../assets/documents/Farmanullah-Ansari-CV.pdf';
 
 const HIGHLIGHTS = [
   { icon:<FaCode />,           title:'Clean Code',   desc:'Readable, maintainable, and well-structured code is a priority in every project.',                      color:'var(--c1)' },

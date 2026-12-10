@@ -289,19 +289,19 @@ section:hover h2::after { width:96px; }
   display:inline-flex; align-items:center; gap:10px; flex-shrink:0;
   white-space:nowrap; text-decoration:none;
 }
-.logo-emblem {
+.logo-img {
   height:38px; width:auto; display:block; object-fit:contain; flex-shrink:0;
   filter: drop-shadow(0 0 10px rgba(42,157,143,.32)) drop-shadow(0 2px 6px rgba(0,0,0,.45));
   transition: transform .2s cubic-bezier(0.16, 1, 0.3, 1), filter .2s ease;
 }
-body.light .logo-emblem {
+body.light .logo-img {
   filter: drop-shadow(0 2px 5px rgba(22,21,19,.16)) contrast(1.04);
 }
-.logo:hover .logo-emblem {
+.logo:hover .logo-img {
   transform: translateY(-1px) scale(1.03);
   filter: drop-shadow(0 0 14px rgba(255,90,54,.38)) drop-shadow(0 3px 8px rgba(0,0,0,.5));
 }
-body.light .logo:hover .logo-emblem {
+body.light .logo:hover .logo-img {
   filter: drop-shadow(0 3px 8px rgba(29,78,216,.24)) contrast(1.06);
 }
 .logo-wordmark {
@@ -1568,15 +1568,15 @@ textarea { resize:vertical; }
   display:inline-flex; align-items:center; gap:12px; margin-bottom:12px;
   white-space:nowrap; text-decoration:none;
 }
-.footer-logo-emblem {
+.footer-logo-img {
   height:44px; width:auto; display:block; object-fit:contain; flex-shrink:0;
   filter: drop-shadow(0 0 12px rgba(42,157,143,.28)) drop-shadow(0 2px 6px rgba(0,0,0,.45));
   transition: transform .2s cubic-bezier(0.16, 1, 0.3, 1);
 }
-body.light .footer-logo-emblem {
+body.light .footer-logo-img {
   filter: drop-shadow(0 2px 6px rgba(22,21,19,.16)) contrast(1.04);
 }
-.footer-logo:hover .footer-logo-emblem {
+.footer-logo:hover .footer-logo-img {
   transform: translateY(-1px) scale(1.03);
 }
 .footer-logo-wordmark {
@@ -1809,7 +1809,7 @@ body.light .timeline-content::before { border-right-color: rgba(124,58,237,.12);
   section h2           { font-size:1.6rem; margin-bottom:28px; }
   .navbar              { height:60px; }
   .logo                { gap:8px; }
-  .logo-emblem         { height:32px; }
+  .logo-img         { height:32px; }
   .logo-wordmark       { font-size:1.38rem; }
 
   .btn-primary, .btn-secondary { padding:11px 22px; font-size:.92rem; }

@@ -1,4 +1,4 @@
-# <img src="./src/assets/images/logo-emblem.png" alt="FA logo" width="32" height="32" style="vertical-align:middle;"/> Farmanullah Ansari — Software Engineer Portfolio
+# <img src="./src/assets/images/logo.png" alt="FA logo" width="32" height="32" style="vertical-align:middle;"/> Farmanullah Ansari — Software Engineer Portfolio
 
 <p align="center">
   <b>A results-driven Software Engineer with a passion for building high-performance, scalable web applications.</b><br/>
@@ -30,7 +30,7 @@
 ---
 
 <p align="center">
-  <img src="./src/assets/images/profile2.png" alt="Farmanullah Ansari" width="260" style="border-radius:50%; box-shadow:0 0 30px rgba(0,0,0,0.45);"/>
+  <img src="./src/assets/images/profile.png" alt="Farmanullah Ansari" width="260" style="border-radius:50%; box-shadow:0 0 30px rgba(0,0,0,0.45);"/>
 </p>
 
 <p align="center">
@@ -82,7 +82,7 @@ The site features a premium glassmorphism aesthetic, an advanced project filteri
 | **Releases** | https://github.com/farmanullah1/My-Portfolio/releases |
 
 <p align="center">
-  <img src="./public/assets/aistudio/Gemini_Generated_Image_7q1von7q1von7q1v_06210bc0.png" alt="Portfolio preview" width="700" style="border-radius:12px; border:1px solid #eee;"/>
+  <img src="./public/assets/images/portfolio-preview.png" alt="Portfolio preview" width="700" style="border-radius:12px; border:1px solid #eee;"/>
   <br/>
   <em>Portfolio live on GitHub Pages</em>
 </p>
@@ -345,7 +345,7 @@ My-Portfolio/
 │   ├── logo512.png / logo192.png   # PWA icons
 │   ├── favicon.ico, favicon-16x16.png, favicon-32x32.png
 │   ├── apple-touch-icon.png, android-chrome-*.png
-│   └── assets/aistudio/        # Generated preview assets
+│   └── assets/images/        # Generated preview assets
 └── src/
     ├── index.js                # React DOM entry point
     ├── App.js                  # Main app shell + section composition + theme + IntersectionObserver
@@ -371,11 +371,11 @@ My-Portfolio/
     │       └── Contact.js      # Contact form & social links
     ├── assets/
     │   ├── images/
-    │   │   ├── logo-emblem.png # Site logo (used in Navbar & Footer)
-    │   │   ├── profile2.webp   # Hero profile image
-    │   │   └── profile2.png    # Profile image
-    │   └── documents/
-    │       └── Farmanullah Ansari CV - All.pdf
+│   │   ├── logo.png # Site logo (used in Navbar & Footer)
+│   │   ├── profile.webp   # Hero profile image
+│   │   └── profile.png    # Profile image
+│   └── documents/
+│       └── Farmanullah-Ansari-CV.pdf
     └── data/
         └── githubProjects.js   # Curated projects + GitHub API merge logic
 ```
@@ -397,3 +397,4 @@ My-Portfolio/
 ## License
 
 ISC License. See `package.json` for details.
+

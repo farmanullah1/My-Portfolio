@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaSun, FaMoon, FaBars, FaTimes } from 'react-icons/fa';
-import logoEmblem from '../../assets/images/logo-emblem.png';
+import logoEmblem from '../../assets/images/logo.png';
 
 const NAV_ITEMS = [
   { label: 'About',          href: '#about'          },
@@ -41,7 +41,7 @@ const Navbar = ({ theme, toggleTheme, activeSection }) => {
         <img
           src={logoEmblem}
           alt="FA logo"
-          className="logo-emblem"
+          className="logo-img"
           width={60}
           height={38}
           referrerPolicy="no-referrer"
